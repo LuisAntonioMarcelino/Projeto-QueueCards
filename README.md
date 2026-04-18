@@ -8,14 +8,14 @@ Com uma interface limpa e intuitiva, o QueueCards permite criar projetos, organi
 
 ## Funcionalidades
 
-- 📋 **Projetos** — crie e gerencie múltiplos projetos
-- 🗂️ **Board Kanban** — filas customizáveis com drag-and-drop
-- 🃏 **Cards** — título, descrição e nível de prioridade
-- 🔴 **Prioridades** — Baixo, Médio, Alta e Crítico
-- 👥 **Membros** — convide colaboradores por e-mail
-- 🔐 **Controle de acesso** — papel Editor (leitura e escrita) ou Leitor (somente leitura)
-- 🌙 **Dark mode** — alternância de tema claro e escuro
-- 🔒 **Autenticação** — JWT via cookie httpOnly com blacklist de tokens
+-  **Projetos** — crie e gerencie múltiplos projetos
+-  **Board Kanban** — filas customizáveis com drag-and-drop
+-  **Cards** — título, descrição e nível de prioridade
+-  **Prioridades** — Baixo, Médio, Alta e Crítico
+-  **Membros** — convide colaboradores por e-mail
+-  **Controle de acesso** — papel Editor (leitura e escrita) ou Leitor (somente leitura)
+-  **Dark mode** — alternância de tema claro e escuro
+-  **Autenticação** — JWT via cookie httpOnly com blacklist de tokens
 
 ---
 
